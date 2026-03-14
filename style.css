@@ -1,0 +1,69 @@
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+font-family:Arial;
+background: linear-gradient(135deg,#667eea,#764ba2);
+}
+
+.player{
+width:320px;
+padding:25px;
+border-radius:20px;
+background:rgba(255,255,255,0.1);
+backdrop-filter:blur(15px);
+color:white;
+text-align:center;
+box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+.cover{
+width:180px;
+border-radius:15px;
+margin-bottom:10px;
+}
+
+.controls{
+margin:15px 0;
+}
+
+.controls button{
+font-size:20px;
+margin:5px;
+border:none;
+padding:10px 15px;
+border-radius:50%;
+cursor:pointer;
+background:white;
+}
+
+.controls button:hover{
+transform:scale(1.1);
+}
+
+#progress{
+width:100%;
+margin:10px 0;
+}
+
+.volume{
+margin:10px 0;
+}
+
+ul{
+list-style:none;
+padding:0;
+margin:0;
+}
+
+ul li{
+padding:8px;
+cursor:pointer;
+border-bottom:1px solid rgba(255,255,255,0.2);
+}
+
+ul li:hover{
+background:rgba(255,255,255,0.2);
+}
